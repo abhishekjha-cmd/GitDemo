@@ -1,0 +1,2 @@
+NEw Branch
+git checkout -b "branch name"
